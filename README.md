@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a **3rd year B.Tech CSE student** at Chaudhary Devi Lal University *(GPA: 9.1 / 10)* and a passionate **Full Stack Developer** who loves turning ideas into real, production-ready web applications.
+I'm a **Final year B.Tech CSE student** at Chaudhary Devi Lal University *(GPA: 9.1 / 10)* and a passionate **Full Stack Developer** who loves turning ideas into real, production-ready web applications.
 
 - 🔭 Currently building full-stack apps with **React · Node.js · MongoDB**
 - 🤖 Explored **AI/ML & Cloud** via IBM SkillsBuild — built AutoAI chatbots & RAG-based LLMs
